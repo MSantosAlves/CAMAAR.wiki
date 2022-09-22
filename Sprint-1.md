@@ -19,10 +19,10 @@ Nesta Sprint, o Scrum Master foi Arthur Gabriel.
 Nesta Sprint, não houve Product Owner.
 
 # Funcionalidades
-A Issue é o bug no linkert, em que quando o código não está comentado, as perguntas desaparecem da página. A funcionalidade é refatorar o código, fazendo os botões do questionário aparecer e funcionarem conforme o esperado. Além disso, ele deve fazer com que campos obrigatórios sejam respondidos ao apertar o botão enviar, e não ir para a próxima página caso falte algum campo.
+A Issue é o bug no likert, em que quando o código não está comentado, as perguntas desaparecem da página. A funcionalidade é refatorar o código, fazendo os botões do questionário aparecer e funcionarem conforme o esperado. Além disso, ele deve fazer com que campos obrigatórios sejam respondidos ao apertar o botão enviar, e não ir para a próxima página caso falte algum campo.
 
 Assim, as regras de negócio são:
-- Páginas de questionários com linkert com botões visíveis e funcionais
+- Páginas de questionários com likert com botões visíveis e funcionais
 - Campos obrigatórios exigindo que usuário responda todos antes de avançar
 
 ## Página quando o erro está comentado:
@@ -35,11 +35,11 @@ Assim, as regras de negócio são:
 ![Página quando o código não está comentado](https://user-images.githubusercontent.com/56028625/189459185-f24f6bc8-a89e-434a-9a7b-fee2fe03ac58.JPG "Página quando o código não está comentado")
 
 
-# Reponsabilidades e divisão de trabalhos
-Nesta primeira Sprint, como eram poucas funcionalidades, todos nos reunimos e realizamos o trabalho em conjunto, colaborando com ideias e como iriamos prosseguir
+# Responsabilidades e divisão de trabalhos
+Nesta primeira Sprint, como eram poucas funcionalidades, todos nos reunimos e realizamos o trabalho em conjunto, colaborando com ideias e como iríamos prosseguir.
 
 # Política de branching
-A política de branching utilizada foi gitflow
+A política de branching utilizada foi gitflow.
 
 # Considerações finais
 Esta primeira sprint foi bem diferente das demais, já que era apenas para já definir funcionalidades e escrevê-las em Gherkin, e por ser a correção de um bug, as funcionalidades já estavam bem definidas na página, e já dava para observar um esqueleto de como ela ficaria ao ser finalizada. Como o grupo é maior, nós nos disponibilizamos a ajudar outros grupos nas próximas sprints.
