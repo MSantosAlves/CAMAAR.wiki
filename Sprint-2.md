@@ -13,7 +13,7 @@
 ### Paulo Victor de Oliveira Magalhães - 190018682
 
 # Scrum Master
-Nesta Sprint, o Scrum Master continuou sendo o Arthur Gabriel.
+Nesta Sprint, o Scrum Master foi o Matheus Santos.
 
 # Product Owner
 Nesta Sprint, não houve Product Owner.
