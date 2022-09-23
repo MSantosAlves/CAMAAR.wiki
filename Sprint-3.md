@@ -35,7 +35,7 @@ Nesta terceira Sprint, foram realizadas reuniões entre os membros para colabora
 - Matheus Felipe e Paulo Victor implementaram as features do Happy e Sad Path
 - Matheus Santos garantiu 100% da cobertura do RSPEC
 - Arthur implementou a documentação pelo RDOC
-- 
+
 
 # Política de branching
 A política de branching utilizada foi gitflow.
