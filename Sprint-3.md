@@ -21,11 +21,9 @@ Nesta Sprint, não houve Product Owner.
 # Funcionalidades
 Para essa etapa o trabalho desenvolvido a cerca da issue (a qual constitui um bug nas questões do tipo likert) teve foco na refatoração e documentação do código, assim as funcionalidades implementadas foram:
 
-- Correção do componente likert, onde foram modificados arquivos no front end do projeto;
-- Correção do controller de QuestionAnswers, em basicamente foi redefinida a controladora das respostas do questionário, além de algumas alterações no código do front;
-- Correção das questões de múltipla escolha, neste caso modificando o questionário não apenas para esse caso específico, mas também para reúso em outras partes do projeto;
-- Criação das regras de negócio do questionário, onde foram realizadas modificações para notificar ao usuário se possuem campos faltantes no preenchimento, notificando-o com mensagem de sucesso e falha;
-- Teste das regras de negócio e da rota de submissão, onde por último foram realizados os testes com o RSpec, modificando vários arquivos no ambiente  de factories.
+- Obtenção de um ABC Score menor que 20 por método;
+- Obtenção de uma Cobertura dos testes (RSpec) maior que 90%. De fato, a cobertura obtida foi de 100% tal como elucida a imagem a seguir.
+
 
 # Responsabilidades e divisão de trabalhos
 Nesta segunda Sprint, foram realizadas reuniões entre os membros para colaboração de forma conjunta, dessa forma foi otimizado o tempo de implementação e verificação de erros. Apesar disso, cada membro focou em uma das partes e realizou o commit, sendo 5 ao todo. Assim, a divisão dos envios ficou:
