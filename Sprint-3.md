@@ -19,7 +19,8 @@ Nesta Sprint, o Scrum Master foi o Igor David.
 Nesta Sprint, não houve Product Owner.
 
 # Funcionalidades
-Tendo em vista que a issue é um bug nas questões do tipo likert, as funcionalidades implementadas foram:
+Para essa etapa o trabalho desenvolvido a cerca da issue (a qual constitui um bug nas questões do tipo likert) teve foco na refatoração e documentação do código, assim as funcionalidades implementadas foram:
+
 - Correção do componente likert, onde foram modificados arquivos no front end do projeto;
 - Correção do controller de QuestionAnswers, em basicamente foi redefinida a controladora das respostas do questionário, além de algumas alterações no código do front;
 - Correção das questões de múltipla escolha, neste caso modificando o questionário não apenas para esse caso específico, mas também para reúso em outras partes do projeto;
