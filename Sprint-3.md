@@ -30,14 +30,15 @@ Para essa etapa o trabalho desenvolvido a cerca da issue (a qual constitui um bu
 # Responsabilidades e divisão de trabalhos
 Nesta terceira Sprint, foram realizadas reuniões entre os membros para colaboração de forma conjunta, dessa forma foi otimizado o tempo de implementação e verificação de erros.
 
-- 
--
-- 
-- 
+- Arthur e Matheus Santos ficaram responsáveis por separar a função create da controladora do questionário em alguns métodos como receber parâmetros, informar caso o usuário não complete um campo em específico dos tipo likert, múltipla escolha e discursiva
+- Igor tentou fazer os testes de complexidade ciclomática, porém devido ao fato de erros ao rodar a gema (Tentamos rodar tanto metric_full quanto saikuro e ambos deram erro, provavelmente devido ao fato de ser uma gema antiga e não ter compatibilidade com versões mais atuais do ruby)
+- Matheus Felipe e Paulo Victor implementaram as features do Happy e Sad Path
+- Matheus Santos garantiu 100% da cobertura do RSPEC
+- Arthur implementou a documentação pelo RDOC
 - 
 
 # Política de branching
 A política de branching utilizada foi gitflow.
 
 # Considerações finais
-Apenas a última funcionalidade de realização dos testes acabou atrasando um pouco, em virtude da complexidade da tarefa e a pouca experiência dos membros com o RSpec.
+O resultado obtido atingiu as expectativas, o bug foi corrgido e a página está funcionando. Graças a refatoração agora é possível de se ter uma maior legibilidade do código que está mais estruturado e bem modularizado.
