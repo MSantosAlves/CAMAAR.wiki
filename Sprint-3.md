@@ -23,15 +23,18 @@ Para essa etapa o trabalho desenvolvido a cerca da issue (a qual constitui um bu
 
 - Obtenção de um ABC Score menor que 20 por método;
 - Obtenção de uma Cobertura dos testes (RSpec) maior que 90%. De fato, a cobertura obtida foi de 100% tal como elucida a imagem a seguir.
+- Elaboração do Happy Path e Sad Path nas features do Cucumber;
+- Documetação do código com RDoc;
 
 
 # Responsabilidades e divisão de trabalhos
-Nesta segunda Sprint, foram realizadas reuniões entre os membros para colaboração de forma conjunta, dessa forma foi otimizado o tempo de implementação e verificação de erros. Apesar disso, cada membro focou em uma das partes e realizou o commit, sendo 5 ao todo. Assim, a divisão dos envios ficou:
-- Correção do componente likert: Matheus Felipe
-- Correção do controller de QuestionAnswers: Matheus Alves
-- Correção das questões de múltipla escolha: Igor David
-- Criação das regras de negócio do questionário: Paulo Victor
-- Teste das regras de negócio e da rota de submissão: Arthur Gabriel
+Nesta terceira Sprint, foram realizadas reuniões entre os membros para colaboração de forma conjunta, dessa forma foi otimizado o tempo de implementação e verificação de erros.
+
+- 
+-
+- 
+- 
+- 
 
 # Política de branching
 A política de branching utilizada foi gitflow.
